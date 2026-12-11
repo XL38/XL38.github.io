@@ -1,13 +1,85 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style.css">
-    <title>Flyweight</title>
+
+    <title>FlyWeight - Travel light</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <p>My first paragraph.</p>
-    <script src="./js/script.js"></script>
+
+    <header class="header">
+
+        <div class="header-actions">
+
+            <button id="menu-toggle" title="Apri menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+    <nav id="dropdown-menu" class="dropdown-menu">
+
+        <a href="#">Account</a>
+        <a href="#">Impostazioni</a>
+        <a href="#">Informazioni</a>
+        <a href="#">Licenze e Copyright</a>
+
+    </nav>
+
+    <main class="main-content">
+
+        <h1>FlyWeight</h1>
+
+        <p class="subtitle">
+            Travel light. Fly smart.
+        </p>
+
+        <section class="search-container">
+
+            <div class="input-group">
+                <label for="departure">Partenza</label>
+
+                <input
+                    type="text"
+                    id="departure"
+                    placeholder="Es. Milano (MXP)"
+                >
+            </div>
+
+            <button id="swap-button" title="Inverti tratte">
+                ⇄
+            </button>
+
+            <div class="input-group">
+                <label for="destination">Destinazione</label>
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="Es. Londra (LHR)"
+                >
+            </div>
+
+            <button id="search-button">
+                Cerca voli →
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 FlyWeight - All rights reserved</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
 </body>
 </html>
